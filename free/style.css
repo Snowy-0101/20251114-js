@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+button {
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.color-change {
+    padding: 1rem 1rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 100px;
+    color: #ffffff;
+    background: linear-gradient(90deg, rgb(255, 123, 0), rgb(247, 1, 95));
+    background-size: 200% 100%; /* 背景を広げて流れる効果を作る */
+    cursor: pointer;
+    transition: background-position 0.4s ease; /* なめらかな動き */
+}
+
+.color-change:hover {
+    background-position: -100% 0; /* 背景を右から左に移動 */
+}
+
+.like-button-js {
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  background-color: #05b;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3); /* 通常の影 */
+  cursor: pointer;
+  transition: translate 0.2s ease, box-shadow 0.2s ease;
+}
+
+.like-button-js:hover {
+  translate: 0 2px; /* ボタンが下がる */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); /* 影を薄く */
+}
+
+.like-button-js.liked {
+    background: #037;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
